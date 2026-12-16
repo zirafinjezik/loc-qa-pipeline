@@ -1,5 +1,9 @@
 {
-  "hud.coins":   { "text": "You earned {0} coins!", "limit": 30 },
-  "menu.start":  { "text": "Press START to begin.", "limit": 10 },
-  "menu.quit":   { "text": "Quit game",             "limit": 20 }
+  "hud.coins":    { "text": "You earned {0} coins!",            "limit": 30 },
+  "menu.start":   { "text": "Press START to begin.",            "limit": 10 },
+  "menu.quit":    { "text": "Quit game",                        "limit": 20 },
+  "shop.price":   { "text": "Bundle price: 12,500 gems",        "limit": 40 },
+  "stat.damage":  { "text": "Deals 1,250.5 damage per hit.",    "limit": 50 },
+  "tip.start":    { "text": "Press \"Start\" to continue.",     "limit": 50 },
+  "tip.levels":   { "text": "Levels 1–5 are unlocked.",         "limit": 50 }
 }

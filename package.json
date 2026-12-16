@@ -11,5 +11,8 @@
   },
   "devDependencies": {
     "vitest": "^3.0.0"
+  },
+  "dependencies": {
+    "lqa-checker": "github:zirafinjezik/lqa_checker#83f66eb11fb5ec48f970b2f25348077b1e5a360c"
   }
 }
